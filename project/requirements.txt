@@ -1,0 +1,19 @@
+# System Resource Monitor
+
+A Python-based system monitoring tool that displays real-time CPU, memory, and disk usage.
+
+## Features
+- CPU usage monitoring
+- Memory usage tracking
+- Disk usage statistics
+- Real-time updates
+
+## Technologies Used
+- Python
+- psutil
+
+## How to Run
+1. Install dependencies:
+   pip install psutil
+2. Run the program:
+   python monitor.py

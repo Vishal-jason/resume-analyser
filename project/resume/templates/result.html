@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analysis Result</title>
+</head>
+<body>
+
+<h2>Resume Analysis Result</h2>
+
+<p><b>Role:</b> {{ role }}</p>
+<p><b>Match Percentage:</b> {{ score }}%</p>
+
+<h3>Skills Found</h3>
+<ul>
+{% for s in found %}
+    <li>{{ s }}</li>
+{% endfor %}
+</ul>
+
+{% if score < 50 %}
+<hr>
+<h3 style="color:red;">Skills You Need to Improve</h3>
+<p>Your resume score is below 50%. Learn these skills:</p>
+
+<ul>
+{% for s in missing %}
+    <li>{{ s }}</li>
+{% endfor %}
+</ul>
+
+{% else %}
+<hr>
+<h3 style="color:green;">Good Match!</h3>
+<p>Your resume matches most of the required skills 👍</p>
+{% endif %}
+
+<br>
+<a href="/">Analyze Another Resume</a>
+
+</body>
+</html>
+

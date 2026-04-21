@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Analyzer</title>
+</head>
+<body>
+
+<h1>Resume Analyzer</h1>
+<p>Upload your resume and select a role</p>
+
+<form method="POST" enctype="multipart/form-data">
+
+    <label>Select Role:</label>
+    <select name="role" required>
+        <option value="software">Software Developer</option>
+        <option value="data">Data Analyst</option>
+        <option value="embedded">Embedded Engineer</option>
+    </select>
+
+    <br><br>
+
+    <label>Upload Resume (PDF only):</label>
+    <input type="file" name="resume" accept=".pdf" required>
+
+    <br><br>
+
+    <button type="submit">Analyze Resume</button>
+
+</form>
+
+</body>
+</html>
